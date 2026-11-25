@@ -60,7 +60,7 @@ const en = {
   reporter: {
     title: 'Match Reporter',
     intro:
-      'Developer debug console: feeds matches through the regular POST /api/matches endpoint (there is no separate "virtual match" channel). OPS-grade service tokens are held by this backend and proxied server-side; the UI never touches plaintext credentials. Participant UUIDs must resolve in HRPAuth or the report is rejected.',
+      'Developer debug console: feeds matches through the regular POST /api/matches endpoint (there is no separate "virtual match" channel). OPS-grade service tokens are held by this backend and proxied server-side; the UI never touches plaintext credentials. Participant UUIDs must resolve in Armorial or the report is rejected.',
     singleTitle: 'Report a single match',
     batchTitle: 'Batch feed',
     batchIntro:

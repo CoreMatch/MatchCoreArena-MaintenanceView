@@ -42,7 +42,7 @@ type mcaSuccessEnvelope struct {
 // 未列出的错误码回落到信封自带 message。
 var mcaErrorCodeMessages = map[string]string{
 	"mca_not_implemented":      "This feature is not implemented on the server yet",
-	"mca_user_not_found":       "Participant Minecraft UUID is unknown to HRPAuth; identity cannot be resolved",
+	"mca_user_not_found":       "Participant Minecraft UUID is unknown to Armorial; identity cannot be resolved",
 	"mca_user_not_provisioned": "Participant account cannot be provisioned locally (UID held by a soft-deleted row); the whole match was rolled back",
 	"mca_invalid_request":      "Invalid request parameters (check team/member structure and timestamp format)",
 	"mca_match_not_found":      "Match does not exist",
@@ -52,7 +52,7 @@ var mcaErrorCodeMessages = map[string]string{
 	"mca_queue_not_joined":     "This identity is not in the matchmaking queue",
 	"mca_season_exists":        "Target season already exists — rollover is one-season-at-a-time and cannot be repeated or rewound",
 	"oauth_insufficient_scope": "Reporting requires an OPS token with the match:report scope.",
-	"oauth_hrpauth_down":       "HRPAuth upstream unavailable (service credentials or upstream outage); retry later",
+	"oauth_hrpauth_down":       "Armorial upstream unavailable (service credentials or upstream outage); retry later",
 	"oauth_token_expired":      "Access token expired",
 	"oauth_login_required":     "Reporting requires an OPS token with the match:report scope. (no credentials were sent)",
 	"oauth_invalid_grant":      "Token invalid or revoked",

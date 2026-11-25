@@ -118,7 +118,7 @@ func TestGetMetrics_OK(t *testing.T) {
 		}
 		w.Header().Set("Content-Type", "application/json")
 		w.Write(envel(map[string]any{
-			"counters":   map[string]int64{"match_report_total": 42},
+			"counters":    map[string]int64{"match_report_total": 42},
 			"queue_depth": map[string]int64{"1v1": 3, "2v2": 7},
 		}))
 	}
@@ -207,7 +207,7 @@ func TestReportMatch_OK(t *testing.T) {
 		w.Write(envel(map[string]any{
 			"id": 1, "match_type": "1v1", "source": "virtual",
 			"winner_team_id": "t1", "game_id": "abc-123",
-			"started_at": "2024-01-01T00:00:00Z",
+			"started_at":  "2024-01-01T00:00:00Z",
 			"finished_at": "2024-01-01T00:10:00Z",
 		}))
 	}
@@ -218,7 +218,7 @@ func TestReportMatch_OK(t *testing.T) {
 	match, err := s.ReportMatch(context.Background(), models.TeamReportInput{
 		MatchType: "1v1",
 		WinnerTeam: models.TeamReportInfo{
-			TeamID: "t1",
+			TeamID:  "t1",
 			Members: []models.ParticipantReport{{UUID: "a"}},
 		},
 		LoserTeams: []models.TeamReportInfo{
@@ -395,8 +395,8 @@ func TestGetMatchmakingStatus_OK(t *testing.T) {
 		}
 		w.Header().Set("Content-Type", "application/json")
 		w.Write(envel(map[string]any{
-			"in_queue":      true,
-			"queue_entry":   map[string]any{"uid": 123, "match_type": "1v1", "rank_score": 1500, "enqueued_at": "t0"},
+			"in_queue":    true,
+			"queue_entry": map[string]any{"uid": 123, "match_type": "1v1", "rank_score": 1500, "enqueued_at": "t0"},
 			"recent_groups": []map[string]any{
 				{"group_id": 1, "match_type": "1v1", "formed_at": "t1", "members": []any{map[string]any{"uid": 123}}, "room": "bw-room-1"},
 			},
@@ -525,8 +525,8 @@ func TestGetAssignment_UpstreamErrorPropagated(t *testing.T) {
 	if err == nil {
 		t.Fatal("expected upstream error, got nil")
 	}
-	if !strings.Contains(err.Error(), "HRPAuth upstream unavailable") || !strings.Contains(err.Error(), "oauth_hrpauth_down") {
-		t.Errorf("expected translated HRPAuth error with code, got: %v", err)
+	if !strings.Contains(err.Error(), "Armorial upstream unavailable") || !strings.Contains(err.Error(), "oauth_hrpauth_down") {
+		t.Errorf("expected translated Armorial error with code, got: %v", err)
 	}
 }
 
