@@ -9,7 +9,7 @@ MatchCoreArena service (MatchCoreArena-Server): inspect users, correct rank
 scores, upload match results manually, simulate the rating formula, and manage
 its own configuration. It must not be confused with a player-facing client —
 players interact through the game ecosystem and match reporters, not through
-this tool. The repository's own documentation rule already declares HA-Contract
+this tool. The repository's own documentation rule already declares MC-Contract
 the sole authoritative source for API documentation, so this tool defines no
 outward behavior of its own.
 
@@ -62,4 +62,4 @@ The tool is an operator-only console, and its identity model reflects that:
 - /home/lnb/Desktop/HA/matchcore/MatchCoreArena-Server/api/middleware/auth.go::HasScope — `HasScope`: maintenance implies all scopes
 - /home/lnb/Desktop/HA/matchcore/MatchCoreArena-Server/api/handler/maintenance.go::ExecuteSQL — ExecuteSQL requires the maintenance scope
 - /home/lnb/Desktop/HA/matchcore/MatchCoreArena-Server/api/router.go::Register — `api.POST("/maintenance/sql", ...)` inside the authenticated group
-- .trae/rules/docs.md::HA-Contract — HA-Contract is the sole documentation authority
+- .trae/rules/docs.md::MC-Contract — MC-Contract is the sole documentation authority

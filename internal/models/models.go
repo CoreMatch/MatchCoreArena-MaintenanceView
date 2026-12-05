@@ -89,7 +89,7 @@ type RedisConfig struct {
 	DB       int    `yaml:"db" json:"db"`
 }
 
-// ─── MCA 业务接口模型（字段与 HA-Contract matchcorearena-business.yaml 对齐）───
+// ─── MCA 业务接口模型（字段与 MC-Contract matchcorearena-business.yaml 对齐）───
 
 // ParticipantReport 上报时的单个参与者（Minecraft UUID 必填）。
 type ParticipantReport struct {

@@ -18,7 +18,7 @@ MatchCoreArena MaintenanceView is a Wails operator console for reporting and dia
 ## Learn more
 
 - [Armorial Wiki](https://wiki.mcnb.dev/) — ecosystem documentation
-- [Armorial Contract](https://github.com/CoreMatch/HA-Contract) — interface contracts
+- [Armorial Contract](https://github.com/CoreMatch/MC-Contract) — interface contracts
 - [MatchCore Portal](https://mcnb.dev/) — Arena overview
 - [MatchCoreArena Server](https://github.com/CoreMatch/MatchCoreArena-Server) — matchmaking and settlement core
 

@@ -71,5 +71,5 @@ layer), so the gap is purely a missing read-only viewer.
 - frontend/src/components/AssignmentInspector.tsx::joinTargetText — `host:port` rendering with em-dash fallback
 - frontend/src/i18n/index.ts::assignment — English copy incl. the read-only/proxy statement
 - frontend/src/App.tsx::menuItems — navigation entry beside Matchmaking
-- /home/lnb/Desktop/HA/HA-Contract/docs/api/openapi/matchcorearena-business.yaml::MatchAssignment — contract shape (v1.10.0)
-- /home/lnb/Desktop/HA/HA-Contract/docs/api/openapi/matchcorearena-business.yaml::/api/matchmaking/assignment/{uuid} — OPS-only endpoint consumed here
+- /home/lnb/Desktop/HA/MC-Contract/docs/api/openapi/matchcorearena-business.yaml::MatchAssignment — contract shape (v1.10.0)
+- /home/lnb/Desktop/HA/MC-Contract/docs/api/openapi/matchcorearena-business.yaml::/api/matchmaking/assignment/{uuid} — OPS-only endpoint consumed here

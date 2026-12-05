@@ -20,7 +20,7 @@ import (
 // 请求，绝不下发到前端。面向操作者的提示文案统一为英文（产品 i18n 方向：
 // 英文为主）。
 
-// mcaErrorEnvelope 上游统一错误信封（HA-Contract ErrorEnvelope）。
+// mcaErrorEnvelope 上游统一错误信封（MC-Contract ErrorEnvelope）。
 type mcaErrorEnvelope struct {
 	Success bool   `json:"success"`
 	Message string `json:"message"`

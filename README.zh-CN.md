@@ -18,7 +18,7 @@ MatchCoreArena MaintenanceView 是一个基于 Wails 的运维控制台，用于
 ## 进一步了解
 
 - [Armorial Wiki](https://wiki.mcnb.dev/) — 生态文档
-- [Armorial Contract](https://github.com/CoreMatch/HA-Contract) — 接口契约
+- [Armorial Contract](https://github.com/CoreMatch/MC-Contract) — 接口契约
 - [MatchCore 官网](https://mcnb.dev/) — Arena 概览
 - [MatchCoreArena Server](https://github.com/CoreMatch/MatchCoreArena-Server) — 匹配与结算核心
 

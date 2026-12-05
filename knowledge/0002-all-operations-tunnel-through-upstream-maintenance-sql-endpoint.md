@@ -7,7 +7,7 @@ Accepted
 The tool must work from any network location that can reach the upstream, so
 it cannot rely on direct access to the service's storage. All data operations
 go through the upstream HTTP API, whose raw-SQL maintenance endpoint is
-contract-defined in HA-Contract as `POST /api/maintenance/sql` requiring the
+contract-defined in MC-Contract as `POST /api/maintenance/sql` requiring the
 `maintenance` scope. The tool originally opened MySQL and Redis connections
 directly; that design was abandoned in favor of the SQL tunnel, and the
 direct-access clients are still constructed at startup but deliberately kept
@@ -52,5 +52,5 @@ Direct Redis access no longer exists: the former `GetRedisKeys` and
 - (removed) former internal/logic/maintenance.go GetRedisKeys / DeleteRedisKey — hard-disabled first, then deleted; no direct Redis surface remains
 - internal/logic/maintenance.go::GetUsers, internal/logic/maintenance.go::UpdateUserRankScore — GetUsers / UpdateUserRankScore SQL
 - internal/logic/maintenance.go::GetSystemStats, internal/logic/maintenance.go::UploadMatchResult — GetSystemStats / UploadMatchResult SQL
-- /home/lnb/Desktop/HA/HA-Contract/docs/api/openapi/matchcorearena-business.yaml (field: /api/maintenance/sql) — contract for `/api/maintenance/sql`
+- /home/lnb/Desktop/HA/MC-Contract/docs/api/openapi/matchcorearena-business.yaml (field: /api/maintenance/sql) — contract for `/api/maintenance/sql`
 - /home/lnb/Desktop/HA/matchcore/MatchCoreArena-Server/internal/service/maintenance.go::ExecuteSQL — server executes raw SQL (Query, fallback Exec)

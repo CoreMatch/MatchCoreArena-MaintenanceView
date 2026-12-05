@@ -1,4 +1,4 @@
-# 0006. Wails v2 + Go Backend with React 19/MUI Frontend; HA-Contract Vendored as a Local Symlink
+# 0006. Wails v2 + Go Backend with React 19/MUI Frontend; MC-Contract Vendored as a Local Symlink
 
 ## Status
 Accepted
@@ -18,9 +18,9 @@ config logic, distributable to individual operators without hosting anything.
   `internal/logic` (MaintenanceService + rating simulation), with DTOs in
   `internal/models` and YAML loading in `internal/config`. The frontend calls
   Go through generated bindings under `frontend/wailsjs/`.
-- HA-Contract is vendored as a committed symlink at the repo root pointing to
-  the absolute local path `/home/lnb/Desktop/HA/HA-Contract/`;
-  `.trae/rules/docs.md` declares HA-Contract the sole documentation authority.
+- MC-Contract is vendored as a committed symlink at the repo root pointing to
+  the absolute local path `/home/lnb/Desktop/HA/MC-Contract/`;
+  `.trae/rules/docs.md` declares MC-Contract the sole documentation authority.
 - `go-sql-driver/mysql` and `go-redis/v9` remain as dependencies for the
   direct-access clients that are initialized but currently unused (entry
   0002); `goccy/go-yaml` handles config parsing and saving.
@@ -29,7 +29,7 @@ config logic, distributable to individual operators without hosting anything.
 - Single-binary distribution with no server component; the UI calls Go
   directly with no internal HTTP layer.
 - Costs and limitations:
-  - The HA-Contract symlink is an absolute path; it resolves only on the
+  - The MC-Contract symlink is an absolute path; it resolves only on the
     original author's machine layout and dangles in any other checkout.
   - The frontend must be built before the Go binary embeds it, and the
     committed generated bindings can drift from `app.go` if regeneration is
@@ -49,6 +49,7 @@ config logic, distributable to individual operators without hosting anything.
 - frontend/src/App.tsx::menuItems — imports, theme, sidebar menu
 - app.go::App — full Wails-bound method surface
 - frontend/wailsjs/go/main/App.d.ts::SimulateRating — generated binding surface
-- .trae/rules/docs.md::HA-Contract — HA-Contract as documentation authority
-- README.md::About — stock Wails template README
-- git ls-tree HEAD — `HA-Contract` mode 120000, target `/home/lnb/Desktop/HA/HA-Contract/`
+- .trae/rules/docs.md::MC-Contract — MC-Contract as documentation authority
+- `README.md:L3-L3 @ aa7f88c` — the stock Wails template README (replaced by the
+  current landing page in `57b92f4`)
+- git ls-tree HEAD — `MC-Contract` mode 120000, target `/home/lnb/Desktop/HA/MC-Contract/`

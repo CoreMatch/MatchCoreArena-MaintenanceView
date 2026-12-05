@@ -68,7 +68,7 @@ UPDATE both succeed.
    deferred content creation.
 7. **`config.yaml` committed with a placeholder `management_token`** —
    closed as a deployment convention, deferred.
-8. **HA-Contract vendored as a symlink to a local absolute path** — closed
+8. **MC-Contract vendored as a symlink to a local absolute path** — closed
    as author-deferred distribution method.
 9. **Rating algorithm duplicated from the server** — closed as
    author-deferred (entry 0003 documents the local copy).
